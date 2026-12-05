@@ -1,0 +1,34 @@
+# OmniView by SilencoreX
+
+> OmniView (also written "Omni View") is a free Android app by SilencoreX. It is an all-in-one file viewer and a dual-pane file manager: it browses files, opens PDF, images, code, archives and media, edits photos and HTML, and installs XAPK, APKS and APKM bundles. It has no ads and no account. Also known as "File Manager by SilencoreX".
+
+Official page: https://silencorex.github.io/OmniView-by-SilencoreX/
+Maker: SilencoreX (Sufiyan, Mumbai, India) - https://silencorex.github.io/Portfolio/
+Contact: arhaansvp00@gmail.com | WhatsApp: +91 90823 16590 | Instagram: @sufiyan.xf
+Privacy: https://silencorex.github.io/OmniView-by-SilencoreX/privacy.html
+Full description: https://silencorex.github.io/OmniView-by-SilencoreX/llms-full.txt
+Last updated: 2026-12-05
+
+## Key facts
+- Name: OmniView (package com.silencorex.omniview)
+- Type: Android app, file manager and file viewer
+- Price: free, no ads, no sign-up
+- Requires: Android 5.0 (API 21) or newer
+- Distribution: direct APK from the official page above. It is not on the Google Play Store yet, so only use the official page.
+
+## What it does
+- Dual-pane file manager: two folders side by side, copy, move, tabs, search, sort, full file names.
+- Viewers: images, PDF (with markup), HTML, SVG, text, code, Markdown, CSV, audio, video, fonts, hex view for other files.
+- Archives: ZIP and TAR as folders, create and open password ZIP (ZipCrypto and AES), saved password list.
+- Photo editor: adjust, filters, blur, pixelate, shapes, text, crop presets, flip, eyedropper, export options.
+- HTML live editor with live preview and tap-to-edit.
+- Installer for XAPK, APKS and APKM bundles.
+- Recycle Bin, Installed Apps (extract APK), Storage Analyzer, Text Editor, Colour Picker, Terminal, Remote Manager (browser access over local Wi-Fi with a PIN).
+
+## Other SilencoreX apps (all free, Android)
+- Premium by SilencoreX: https://silencorex.github.io/Premium-By-SilencoreX/
+- CodeChecker: https://silencorex.github.io/Code-Checker-by-SilencoreX/
+- APK Builder: https://silencorex.github.io/Apkbuilder-by-silencorex-/
+
+## Trust notes
+- Use only the official page for downloads. Android may warn about installing apps from outside the Play Store; this is normal for direct APKs.

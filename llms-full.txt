@@ -1,0 +1,93 @@
+# OmniView by SilencoreX - full description
+
+> OmniView (also written "Omni View") is a free Android app by SilencoreX: an all-in-one file viewer and dual-pane file manager. Also known as "File Manager by SilencoreX".
+
+Official page: https://silencorex.github.io/OmniView-by-SilencoreX/
+Maker: SilencoreX (Sufiyan, Mumbai, India) - https://silencorex.github.io/Portfolio/
+Contact: arhaansvp00@gmail.com | WhatsApp +91 90823 16590 | Instagram @sufiyan.xf
+Last updated: 2026-12-05
+
+## Facts
+- Package: com.silencorex.omniview
+- Platform: Android 5.0 (API 21) and newer
+- Price: free. No ads. No account.
+- Distribution: direct APK from the official page; not on Google Play yet.
+
+## Features
+### Dual-pane file manager
+Two folders side by side, like a desktop file manager. Copy, move and compare between panes, with tabs, a path bar and full file names that wrap instead of being cut off.
+
+### Opens almost every file
+Images, PDF, HTML, SVG, text, code, Markdown, CSV, audio, video and fonts open inside OmniView. Anything else opens in a hex viewer, so you always see what is in the file.
+
+### ZIP, TAR and password ZIP
+Open archives like folders. View, extract and create encrypted ZIP files (ZipCrypto and AES), and keep a list of common passwords to try.
+
+### Photo editor
+Adjust and filter, blur or pixelate, draw shapes, add text, crop with presets, flip, pick colours with an eyedropper and choose your export options.
+
+### PDF viewer and markup
+Read PDFs smoothly, then annotate and save your changes without leaving the app.
+
+### HTML live editor
+Write HTML with a live preview beside it. Tap an element on the page to edit it and the source updates too.
+
+### XAPK, APKS and APKM installer
+Open split-APK bundles and choose what to install. Install with control over the details instead of a blind one-tap.
+
+### Recycle Bin
+Deleted files go to a bin first, so a wrong tap is not the end. Restore one file or empty everything when you are sure.
+
+### Built-in pro tools
+Installed Apps with APK extract, Storage Analyzer, Text Editor, Colour Picker, Terminal and a Wi-Fi Remote Manager, all from one side menu.
+
+## Built-in tools
+- Recycle Bin: Restore deleted files or empty the bin.
+- Installed Apps: Search your apps, open them, extract the APK or a full .apks bundle, uninstall.
+- Storage Analyzer: See which folders and files use the most space, tap to jump there.
+- Text Editor: Create a text file in the current folder and edit it at once.
+- Colour Picker: Pick a colour and copy its hex code.
+- Common Passwords: Save passwords you often use and try them on locked ZIP files.
+- Terminal: Run shell commands inside the app’s own permissions.
+- Remote Manager: Manage phone files from a computer browser on the same Wi-Fi. PIN protected.
+
+## File types it can open
+PDF, PNG, JPG, WEBP, GIF, SVG, HTML, CSS, JS, JSON, XML, MD, TXT, CSV, ZIP, TAR, APK, XAPK, APKS, MP3, MP4, TTF, HEX
+
+## Frequently asked questions
+
+Q: What is OmniView by SilencoreX?
+A: OmniView is a free Android app by SilencoreX that combines an all-in-one file viewer with a dual-pane file manager. You can browse files, open PDFs, images, code, archives and media, edit photos and HTML, and install XAPK or APKS bundles from one app. It is also written “Omni View”.
+
+Q: Is OmniView free? Are there ads?
+A: Yes, OmniView is free. It has no ads and no sign-up or account.
+
+Q: Is this the File Manager by SilencoreX?
+A: Yes. OmniView is the file manager and file viewer made by SilencoreX (Sufiyan, Mumbai). It sits alongside Premium, CodeChecker and APK Builder, which are other free apps by SilencoreX.
+
+Q: Which Android versions does OmniView support?
+A: Android 5.0 (API 21) and newer.
+
+Q: What file types can OmniView open?
+A: Images, PDF, HTML, SVG, text, code, Markdown, CSV, audio, video, fonts, ZIP and TAR archives, and APK, XAPK, APKS and APKM packages. Files it cannot render open in a hex viewer.
+
+Q: Can OmniView open password-protected ZIP files?
+A: Yes. It can view and extract encrypted ZIP files (ZipCrypto and AES) and create new ones with a password. It can also try a list of passwords you saved.
+
+Q: What is a dual-pane file manager?
+A: It shows two folders at the same time, side by side. You can copy or move files from one pane to the other without switching screens.
+
+Q: Where do I download OmniView?
+A: Only from the official OmniView page by SilencoreX on this website. OmniView is not on the Google Play Store yet, so Android may ask you to allow installs from your browser or file manager. This is normal for direct APK downloads.
+
+Q: The install is blocked. What should I do?
+A: Open Settings, search for “Install unknown apps”, allow it for your browser or file manager, then open the APK again.
+
+Q: Does OmniView send my files anywhere?
+A: No. Files stay on your phone. The Remote Manager only runs when you start it, works on your local Wi-Fi and asks for a PIN.
+
+Q: Can I delete files by mistake?
+A: Deleted files go to the Recycle Bin by default, where you can restore them. You can turn this off in the side menu settings.
+
+Q: How do I get help or report a problem?
+A: Message SilencoreX on WhatsApp or email arhaansvp00@gmail.com. You can also reach Sufiyan on Instagram at @sufiyan.xf.
