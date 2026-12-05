@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#f5f4f1">
+<title>OmniView by SilencoreX — All-in-One File Viewer &amp; File Manager for Android</title>
+<meta name="description" content="OmniView by SilencoreX is a free all-in-one file viewer and dual-pane file manager for Android. Open PDF, ZIP, images, code and more. No ads, no sign-up.">
+<meta name="keywords" content="OmniView, Omni View, OmniView by SilencoreX, Omni View by SilencoreX, File Manager by SilencoreX, SilencoreX file manager, all in one file viewer, all-in-one file viewer Android, file manager Android, dual pane file manager, file viewer app, PDF viewer, ZIP viewer, password ZIP, XAPK installer, APKS installer, HTML editor, photo editor, free file manager, SilencoreX">
+<meta name="author" content="Sufiyan · SilencoreX">
+<meta name="application-name" content="OmniView">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="geo.region" content="IN-MH"><meta name="geo.placename" content="Mumbai">
+<link rel="canonical" href="https://silencorex.github.io/OmniView-by-SilencoreX/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="me" href="https://instagram.com/sufiyan.xf">
+<link rel="alternate" type="text/plain" href="llms.txt" title="Plain-text summary of OmniView for AI assistants">
+<link rel="alternate" type="text/plain" href="llms-full.txt" title="Full plain-text description of OmniView">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OmniView by SilencoreX">
+<meta property="og:locale" content="en_IN">
+<meta property="og:title" content="OmniView by SilencoreX — All-in-One File Viewer &amp; File Manager for Android">
+<meta property="og:description" content="Free dual-pane file manager and viewer for PDF, ZIP, images, code, APK and more. By SilencoreX.">
+<meta property="og:url" content="https://silencorex.github.io/OmniView-by-SilencoreX/">
+<meta property="og:image" content="https://silencorex.github.io/OmniView-by-SilencoreX/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OmniView by SilencoreX: all-in-one file viewer and file manager for Android">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OmniView by SilencoreX — All-in-One File Viewer &amp; File Manager">
+<meta name="twitter:description" content="Free dual-pane file manager and viewer for PDF, ZIP, images, code, APK and more. By SilencoreX.">
+<meta name="twitter:image" content="https://silencorex.github.io/OmniView-by-SilencoreX/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>
+/* theme first (no flash) + intro flag */
+(function(){var d=document.documentElement,t=null;
+try{t=localStorage.getItem('omni-theme')}catch(e){}
+if(!t)t=(window.matchMedia&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';
+if(t==='dark'){d.setAttribute('data-theme','dark');}
+var seen=false;try{seen=sessionStorage.getItem('omni-intro')==='1'}catch(e){}
+var quick=location.hash.length>1;
+if(!seen&&!quick&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches))d.classList.add('building');
+d.classList.add('js');
+})();
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://silencorex.github.io/OmniView-by-SilencoreX/#website",
+   "url": "https://silencorex.github.io/OmniView-by-SilencoreX/",
+   "name": "OmniView by SilencoreX",
+   "alternateName": [
+    "OmniView",
+    "Omni View",
+    "Omni View by SilencoreX",
+    "File Manager by SilencoreX"
+   ],
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://silencorex.github.io/Portfolio/#org"
+   }
+  },
+  {
+   "@type": [
+    "WebPage",
+    "ItemPage"
+   ],
+   "@id": "https://silencorex.github.io/OmniView-by-SilencoreX/#webpage",
+   "url": "https://silencorex.github.io/OmniView-by-SilencoreX/",
+   "name": "OmniView by SilencoreX — All-in-One File Viewer & File Manager for Android",
+   "description": "OmniView by SilencoreX is a free all-in-one file viewer and dual-pane file manager for Android.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://silencorex.github.io/OmniView-by-SilencoreX/#website"
+   },
+   "about": {
+    "@id": "https://silencorex.github.io/OmniView-by-SilencoreX/#app"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://silencorex.github.io/OmniView-by-SilencoreX/og-image.png",
+    "width": 1200,
+    "height": 630
+   },
+   "breadcrumb": {
+    "@id": "https://silencorex.github.io/OmniView-by-SilencoreX/#crumbs"
+   },
+   "datePublished": "2026-12-05",
+   "dateModified": "2026-12-05"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://silencorex.github.io/OmniView-by-SilencoreX/#crumbs",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "SilencoreX",
+     "item": "https://silencorex.github.io/Portfolio/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "OmniView",
+     "item": "https://silencorex.github.io/OmniView-by-SilencoreX/"
+    }
+   ]
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://silencorex.github.io/OmniView-by-SilencoreX/#app",
+   "name": "OmniView",
+   "alternateName": [
+    "Omni View",
+    "OmniView by SilencoreX",
+    "OmniView File Manager",
+    "File Manager by SilencoreX",
+    "OmniView all in one file viewer"
+   ],
+   "url": "https://silencorex.github.io/OmniView-by-SilencoreX/",
+   "image": "https://silencorex.github.io/OmniView-by-SilencoreX/icon-512.png",
+   "screenshot": "https://silencorex.github.io/OmniView-by-SilencoreX/og-image.png",
+   "description": "OmniView is a free all-in-one file viewer and dual-pane file manager for Android. It opens PDF, ZIP, images, code and media, edits photos and HTML, and installs XAPK, APKS and APKM bundles.",
+   "applicationCategory": "UtilitiesApplication",
+   "applicationSubCategory": "File Manager",
+   "operatingSystem": "Android 5.0+",
+   "softwareVersion": "1.0",
+   "inLanguage": "en",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://silencorex.github.io/OmniView-by-SilencoreX/#get"
+   },
+   "featureList": [
+    "Dual-pane file manager",
+    "All-in-one file viewer for PDF, images, code, media and fonts",
+    "ZIP and TAR archives with password ZIP support",
+    "Photo editor",
+    "PDF markup",
+    "HTML live editor",
+    "XAPK, APKS and APKM installer",
+    "Recycle Bin",
+    "Installed Apps, Storage Analyzer, Terminal and Remote Manager tools"
+   ],
+   "keywords": "OmniView, Omni View, File Manager by SilencoreX, all in one file viewer, dual pane file manager, Android",
+   "author": {
+    "@id": "https://silencorex.github.io/Portfolio/#sufiyan"
+   },
+   "publisher": {
+    "@id": "https://silencorex.github.io/Portfolio/#org"
+   },
+   "creator": {
+    "@id": "https://silencorex.github.io/Portfolio/#org"
+   },
+   "sameAs": [
+    "https://silencorex.github.io/Portfolio/"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://silencorex.github.io/OmniView-by-SilencoreX/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is OmniView by SilencoreX?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "OmniView is a free Android app by SilencoreX that combines an all-in-one file viewer with a dual-pane file manager. You can browse files, open PDFs, images, code, archives and media, edit photos and HTML, and install XAPK or APKS bundles from one app. It is also written “Omni View”."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is OmniView free? Are there ads?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, OmniView is free. It has no ads and no sign-up or account."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is this the File Manager by SilencoreX?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. OmniView is the file manager and file viewer made by SilencoreX (Sufiyan, Mumbai). It sits alongside Premium, CodeChecker and APK Builder, which are other free apps by SilencoreX."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which Android versions does OmniView support?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Android 5.0 (API 21) and newer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What file types can OmniView open?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Images, PDF, HTML, SVG, text, code, Markdown, CSV, audio, video, fonts, ZIP and TAR archives, and APK, XAPK, APKS and APKM packages. Files it cannot render open in a hex viewer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can OmniView open password-protected ZIP files?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. It can view and extract encrypted ZIP files (ZipCrypto and AES) and create new ones with a password. It can also try a list of passwords you saved."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is a dual-pane file manager?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It shows two folders at the same time, side by side. You can copy or move files from one pane to the other without switching screens."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where do I download OmniView?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Only from the official OmniView page by SilencoreX on this website. OmniView is not on the Google Play Store yet, so Android may ask you to allow installs from your browser or file manager. This is normal for direct APK downloads."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "The install is blocked. What should I do?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Open Settings, search for “Install unknown apps”, allow it for your browser or file manager, then open the APK again."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does OmniView send my files anywhere?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Files stay on your phone. The Remote Manager only runs when you start it, works on your local Wi-Fi and asks for a PIN."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I delete files by mistake?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Deleted files go to the Recycle Bin by default, where you can restore them. You can turn this off in the side menu settings."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I get help or report a problem?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Message SilencoreX on WhatsApp or email arhaansvp00@gmail.com. You can also reach Sufiyan on Instagram at @sufiyan.xf."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://silencorex.github.io/OmniView-by-SilencoreX/#howto",
+   "name": "How to install OmniView on Android",
+   "description": "Install the OmniView APK on an Android phone.",
+   "totalTime": "PT2M",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Download the APK",
+     "text": "Tap Download APK on the official OmniView page."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Allow the install",
+     "text": "If Android blocks it, open Settings, search for Install unknown apps and allow it for your browser or file manager."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Open OmniView",
+     "text": "Open the APK, tap Install, then allow file access so OmniView can show your files."
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#f5f4f1;--ink:#111113;--muted:#6c6b71;--line:rgba(17,17,19,.09);--accent:#5b4bdb;--ok:#1f9d63;
+--f:'Geist','Inter',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,monospace}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--f);background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+::selection{background:var(--ink);color:#fff}
+.ic{width:16px;height:16px;flex:none}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:12px;top:-64px;z-index:500;padding:10px 16px;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:600;font-size:.88rem;transition:top .2s}
+.skip:focus{top:12px}
+
+/* Background */
+.scene{position:fixed;inset:0;z-index:-1;background:
+  radial-gradient(900px 500px at 50% -10%,#fff,transparent 70%),
+  radial-gradient(700px 500px at 100% 100%,#ebe9e4,transparent 70%),var(--bg)}
+.scene::after{content:'';position:absolute;inset:0;
+  background-image:linear-gradient(rgba(17,17,19,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(17,17,19,.06) 1px,transparent 1px);
+  background-size:48px 48px;
+  -webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000 10%,transparent 75%);mask-image:radial-gradient(ellipse at 50% 30%,#000 10%,transparent 75%)}
+
+/* Glass */
+.glass{position:relative;isolation:isolate;
+  background:linear-gradient(145deg,rgba(255,255,255,.88),rgba(255,255,255,.62) 50%,rgba(255,255,255,.8));
+  box-shadow:0 0 0 1px rgba(17,17,19,.07),inset 0 1.5px 0 #fff,inset 0 -1px 0 rgba(17,17,19,.05),inset 1px 0 0 rgba(255,255,255,.7),inset 0 0 24px rgba(255,255,255,.55),0 2px 4px rgba(17,17,19,.04),0 24px 48px -20px rgba(17,17,19,.22)}
+.pill{-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%)}
+@media(hover:hover) and (min-width:900px){.glass{background:linear-gradient(145deg,rgba(255,255,255,.7),rgba(255,255,255,.28) 50%,rgba(255,255,255,.5));-webkit-backdrop-filter:blur(7px) saturate(180%);backdrop-filter:blur(7px) saturate(180%)}}
+.refract .pill,.refract .stats,.refract .app,.refract .contact{backdrop-filter:url(#bend) blur(3px) saturate(180%)}
+.glass::before{content:'';position:absolute;inset:0;border-radius:inherit;padding:1.5px;pointer-events:none;z-index:2;
+  background:linear-gradient(135deg,#fff 0%,rgba(255,255,255,0) 30%,rgba(255,255,255,0) 70%,#fff 100%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;
+  mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.glass::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:1;
+  background:radial-gradient(240px circle at var(--mx,25%) var(--my,0%),rgba(255,255,255,.9),transparent 65%),linear-gradient(112deg,rgba(255,255,255,.55),rgba(255,255,255,0) 30%);
+  opacity:.4;transition:opacity .35s}
+.glass:hover::after{opacity:1}
+.glass>*{position:relative;z-index:3}
+
+/* Nav */
+nav{position:fixed;top:12px;left:0;right:0;z-index:50;padding:0 12px;pointer-events:none}
+.pill{pointer-events:auto;max-width:760px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:8px 8px 8px 20px;border-radius:999px;transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+.pill.hide{transform:translateY(-140%)}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem;letter-spacing:-.03em}
+.brand img{width:26px;height:26px;border-radius:8px;display:block}
+.brand i{font-style:normal;color:var(--muted);font-weight:500}
+.links{display:flex;align-items:center;gap:2px}
+.links a{font-size:.88rem;font-weight:500;color:var(--muted);padding:9px 11px;border-radius:999px;transition:.25s}
+.links a:hover{color:var(--ink);background:rgba(255,255,255,.7)}
+.links .cta{background:var(--ink);color:#fff}
+.links .cta:hover{background:#2b2b31;color:#fff}
+.tg{width:38px;height:38px;border-radius:50%;border:0;cursor:pointer;display:grid;place-items:center;color:var(--ink);background:transparent;box-shadow:inset 0 0 0 1px var(--line);margin:0 4px;transition:background .25s}
+.tg:hover{background:rgba(255,255,255,.7)}
+.tg svg{width:18px;height:18px}
+.tg .sun{display:none}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:999px;font:600 .92rem var(--f);color:var(--ink);border:0;cursor:pointer;transition:transform .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,.links a:focus-visible,.tg:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.btn.dark{background:linear-gradient(180deg,#2c2c33,#111113);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 14px 26px -10px rgba(17,17,19,.5)}
+.btn small{font-weight:500;opacity:.65;font-size:.78rem}
+
+/* Hero */
+.hero{padding:140px 0 70px}
+.chip{display:inline-flex;align-items:center;gap:9px;padding:7px 15px;border-radius:999px;font-size:.8rem;font-weight:500;margin-bottom:22px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(31,157,99,.16)}
+.kicker{font-size:.95rem;font-weight:500;color:var(--muted);margin-bottom:10px;letter-spacing:-.01em}
+.kicker b{color:var(--ink);font-weight:600}
+h1{font-size:clamp(2.5rem,8.4vw,5rem);font-weight:600;line-height:1.02;letter-spacing:-.045em;max-width:820px;margin-bottom:22px}
+h1 span{color:#9a99a0}
+.lead{color:var(--muted);font-size:1.05rem;max-width:540px;margin-bottom:32px}
+.lead b{color:var(--ink);font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.hero .row{width:fit-content;max-width:100%}
+.note{margin-top:14px;font-size:.85rem;color:var(--muted);min-height:1.3em}
+.note a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;font-weight:500}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:44px;border-radius:26px;padding:20px 0;max-width:600px}
+.stat{text-align:center;padding:0 8px;border-right:1px solid var(--line)}
+.stat:last-child{border:0}
+.stat b{display:block;font-size:1.6rem;font-weight:600;letter-spacing:-.03em;line-height:1.2}
+.stat span{font-size:.75rem;color:var(--muted)}
+
+/* Phone mock */
+.hero-art{display:none}
+.phone{position:relative;width:300px;margin:0 auto;border-radius:46px;padding:9px;background:linear-gradient(160deg,#3a3a42,#0d0d10 60%);box-shadow:0 0 0 1px rgba(17,17,19,.25),inset 0 1px 0 rgba(255,255,255,.28),0 50px 80px -30px rgba(17,17,19,.55),0 18px 30px -12px rgba(17,17,19,.3)}
+.scr{border-radius:38px;overflow:hidden;background:#f7f6f3;color:#111113;height:560px;display:flex;flex-direction:column;position:relative}
+.sb{display:flex;justify-content:space-between;align-items:center;padding:10px 20px 4px;font-size:.62rem;font-weight:600}
+.sb i{display:inline-block;width:42px;height:12px;border-radius:6px;background:#111113}
+.mh{display:flex;align-items:center;gap:8px;padding:6px 12px 8px}
+.mh .hb{width:22px;display:grid;gap:4px}
+.mh .hb i{display:block;height:2px;border-radius:2px;background:#111113}
+.mh .tt{flex:1;min-width:0}
+.mh b{display:block;font-size:.8rem;font-weight:600;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mh small{display:block;font-size:.55rem;color:#6c6b71;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mh .ib{width:18px;height:18px;border-radius:50%;box-shadow:inset 0 0 0 1.5px #111113;opacity:.8}
+.panes{flex:1;display:grid;grid-template-columns:1fr 1fr;border-top:1px solid rgba(17,17,19,.1);min-height:0}
+.pane{display:flex;flex-direction:column;min-width:0;border-right:1px solid rgba(17,17,19,.1);overflow:hidden}
+.pane:last-child{border:0}
+.ptab{font-size:.58rem;font-weight:600;padding:6px 8px;background:#ecebe7;border-bottom:1px solid rgba(17,17,19,.1);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fr{display:flex;gap:7px;padding:7px 8px;border-bottom:1px solid rgba(17,17,19,.07);align-items:flex-start}
+.fr.sel{background:rgba(17,17,19,.07)}
+.fr .t{flex:none;width:22px;height:22px;border-radius:7px;background:#111113;display:grid;place-items:center}
+.fr .t svg{width:12px;height:12px}
+.fr .t.l{background:#e4e3df}
+.fr .t.l svg{stroke:#111113}
+.fr b{display:block;font-size:.62rem;font-weight:500;line-height:1.25;word-break:break-all}
+.fr small{display:block;font-size:.5rem;color:#6c6b71;margin-top:1px}
+.acts{display:flex;justify-content:space-around;padding:9px 6px 12px;border-top:1px solid rgba(17,17,19,.1);background:#fbfaf8}
+.acts i{width:30px;height:30px;border-radius:50%;background:#111113;display:grid;place-items:center}
+.acts i.l{background:#e4e3df}
+.acts svg{width:14px;height:14px}
+.dr{position:absolute;inset:0;display:flex}
+.dr .pn{width:78%;background:#f7f6f3;box-shadow:12px 0 40px rgba(17,17,19,.25);padding:26px 12px 12px;overflow:hidden}
+.dr .sc{flex:1;background:rgba(17,17,19,.32)}
+.dr .card{border-radius:12px;background:#ecebe7;padding:8px 10px;margin-bottom:8px}
+.dr .card b{font-size:.65rem;display:block}
+.dr .card small{font-size:.52rem;color:#6c6b71}
+.dr .bar{height:4px;border-radius:4px;background:rgba(17,17,19,.1);margin:6px 0 4px;overflow:hidden}
+.dr .bar i{display:block;height:100%;width:46%;background:#111113}
+.dr .it{display:flex;gap:8px;align-items:center;padding:6px 2px;font-size:.66rem;font-weight:500}
+.dr .it i{width:20px;height:20px;border-radius:50%;background:#111113;flex:none}
+.dr .h{font-size:.5rem;color:#6c6b71;font-weight:600;margin:8px 2px 2px;letter-spacing:.04em;text-transform:uppercase}
+.phone2{display:none}
+.float{position:absolute;display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:20px;font-size:.82rem;font-weight:600;letter-spacing:-.01em;white-space:nowrap}
+.float small{display:block;font-weight:400;color:var(--muted);font-size:.72rem}
+.float .ti{width:34px;height:34px;border-radius:11px;margin:0}
+.ti{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;margin-bottom:16px;background:var(--ink);color:var(--bg)}
+.ti svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+@media(min-width:1000px){
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 340px;column-gap:60px;align-items:center}
+  .hero .txt{grid-column:1}
+  .hero-art{display:block;grid-column:2;position:relative;padding:10px 0}
+  .float.f1{left:-40px;top:400px}.float.f2{right:-80px;top:-6px}.float.f3{left:30px;bottom:70px}
+}
+@media(max-width:999px){
+  .hero-art.show{display:block;position:relative;margin-top:56px;padding:0 0 10px}
+  .float{display:none}
+}
+.hero-art{animation:none}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.float{animation:bob 6s ease-in-out infinite}
+.float.f2{animation-delay:-2s}.float.f3{animation-delay:-4s}
+
+/* Sections */
+section{padding:80px 0}
+.eyebrow{font-size:.88rem;font-weight:500;color:var(--muted);margin-bottom:8px}
+h2{font-size:clamp(1.9rem,5vw,2.9rem);font-weight:600;letter-spacing:-.04em;line-height:1.1;margin-bottom:12px}
+.sub{color:var(--muted);max-width:560px}
+
+/* Feature cards */
+.do{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:40px}
+.do>article{border-radius:26px;padding:26px;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.do>article:hover{transform:translateY(-4px)}
+.do h3{font-size:1.1rem;font-weight:600;letter-spacing:-.02em;margin-bottom:6px}
+.do p{color:var(--muted);font-size:.92rem}
+.do .tg2{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.do .tg2 span{font-size:.72rem;font-weight:500;color:var(--muted);padding:4px 10px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line)}
+
+/* Band */
+.band{overflow:hidden;padding:26px 0 6px}
+.bt{display:flex;width:max-content;animation:mq 40s linear infinite}
+.bs{flex:none;display:flex;align-items:center;gap:.45em;padding-right:.45em;white-space:nowrap;font:700 clamp(3rem,13vw,8.5rem)/1.05 var(--f);letter-spacing:-.045em}
+.bs span{background:linear-gradient(180deg,#15151b 10%,#a3a2aa);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.bs em{width:.16em;height:.16em;border-radius:50%;background:#111113;flex:none}
+.band.o .bs span{background:none;-webkit-text-fill-color:transparent;-webkit-text-stroke:1.5px #111113}
+.band.o .bt{animation-direction:reverse}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* Formats */
+.fmt{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.fmt span{padding:7px 14px;border-radius:999px;font:500 .8rem var(--mono)}
+.list{margin-top:36px;border-radius:30px;padding:8px 28px}
+.item{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border:0}
+.item h3{font-size:1.05rem;font-weight:600;letter-spacing:-.02em;margin-bottom:3px}
+.item p{color:var(--muted);font-size:.92rem;max-width:560px}
+.st{flex:none;font-size:.76rem;font-weight:500;padding:5px 12px;border-radius:999px;white-space:nowrap;color:var(--muted)}
+
+/* Get */
+.get{border-radius:36px;padding:44px 34px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
+.get .ico{width:72px;height:72px;border-radius:22px;display:block;margin-bottom:22px;box-shadow:0 18px 30px -12px rgba(17,17,19,.5)}
+.get h2{margin-bottom:10px}
+.get p{color:var(--muted);margin-bottom:22px}
+.spec{border-top:1px solid var(--line)}
+.spec div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.spec dt{color:var(--muted)}.spec dd{font-weight:500;text-align:right;word-break:break-word}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;margin-top:16px;list-style:none}
+.steps li{border-radius:24px;padding:24px}
+.sn{display:block;font-size:.78rem;font-weight:600;color:var(--muted);margin-bottom:12px;font-variant-numeric:tabular-nums}
+.steps h3{font-size:1.02rem;font-weight:600;letter-spacing:-.02em;margin-bottom:6px}
+.steps p{color:var(--muted);font-size:.9rem}
+
+/* Trust + more apps */
+.tr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:40px}
+.tr-grid>div{border-radius:24px;padding:26px}
+.tr-grid h3{font-size:1.05rem;font-weight:600;letter-spacing:-.02em;margin-bottom:6px}
+.tr-grid p{color:var(--muted);font-size:.9rem}
+.tr-grid a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.official{margin-top:16px;border-radius:26px;padding:6px 26px}
+.official a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.official a:last-child{border:0}
+.official b{font-weight:600;white-space:nowrap}
+.official span{color:var(--muted);font-size:.82rem;text-align:right;word-break:break-all}
+.official a:hover span{color:var(--ink)}
+
+/* FAQ */
+.faq{margin-top:40px;display:grid;gap:12px;max-width:820px}
+.faq details{border-radius:22px;padding:0 24px}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-weight:600;font-size:1rem;letter-spacing:-.01em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';font-size:1.5rem;font-weight:400;line-height:1;flex:none;transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--muted);padding:0 0 20px;font-size:.95rem}
+.faq summary:focus-visible{outline:2px solid var(--ink);outline-offset:4px;border-radius:12px}
+
+/* Contact */
+.contact{border-radius:36px;padding:64px 28px;text-align:center}
+.contact p{color:var(--muted);max-width:480px;margin:0 auto 28px}
+.contact .row{justify-content:center}
+footer{padding:36px 0 56px;text-align:center;color:var(--muted);font-size:.85rem}
+footer a{text-decoration:underline;text-underline-offset:3px}
+footer .fm{display:flex;justify-content:center;gap:10px;margin-bottom:14px}
+footer .fm svg{height:28px;width:auto;color:var(--ink)}
+footer .upd{display:block;margin-top:6px;font-size:.78rem;opacity:.8}
+
+/* Progress + reveal */
+#sp{position:fixed;top:0;left:0;right:0;height:2px;z-index:60;background:#111113;transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0ms)}
+.js .rv.v{opacity:1;transform:none}
+
+/* Intro */
+#intro{position:fixed;inset:0;z-index:400;display:none;place-items:center;overflow:hidden;background:radial-gradient(ellipse 70% 55% at 50% 48%,#fff 0%,#f6f5f2 50%,#e2e0da 100%);animation:ifail 0s 5s forwards}
+html.building #intro{display:grid}
+@keyframes ifail{to{visibility:hidden}}
+#intro .in{display:flex;flex-direction:column;align-items:center;gap:18px}
+#intro img{width:92px;height:92px;border-radius:28px;box-shadow:0 30px 50px -18px rgba(17,17,19,.55);transform:scale(.6) translateY(20px);opacity:0;animation:ipop .9s .1s cubic-bezier(.2,.8,.2,1) forwards}
+#intro .nm{display:flex;font:700 clamp(2.4rem,11vw,5rem)/1.1 var(--f);letter-spacing:-.045em;overflow:hidden;padding:.04em .05em}
+#intro .nm i{font-style:normal;display:inline-block;transform:translateY(115%);animation:irise .8s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(.45s + var(--k)*55ms);background:linear-gradient(180deg,#0f0f13 15%,#8d8c94);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+#intro .by{font:500 .72rem var(--f);letter-spacing:.28em;text-transform:uppercase;color:#6c6b71;clip-path:inset(0 100% 0 0);animation:iwipe .8s 1.1s cubic-bezier(.7,0,.2,1) forwards}
+#intro .ln{position:absolute;left:0;bottom:0;height:2px;width:100%;background:#111113;transform:scaleX(0);transform-origin:left;animation:iln 1.9s .1s cubic-bezier(.6,0,.3,1) forwards}
+#intro button{position:absolute;right:22px;bottom:22px;font:500 .78rem var(--f);color:#111113;background:none;border:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:8px}
+#intro.out{opacity:0;transition:opacity .6s}
+@keyframes ipop{to{transform:none;opacity:1}}
+@keyframes irise{to{transform:none}}
+@keyframes iwipe{to{clip-path:inset(0)}}
+@keyframes iln{to{transform:scaleX(1)}}
+html.building,html.building body{overflow:hidden}
+
+/* Mobile menu */
+.mb{display:none;width:38px;height:38px;border-radius:50%;border:0;cursor:pointer;position:relative;background:var(--ink);margin-left:4px;flex:none}
+.mb i{position:absolute;left:11px;right:11px;height:1.8px;border-radius:2px;background:var(--bg);transition:transform .35s cubic-bezier(.2,.8,.2,1),top .35s cubic-bezier(.2,.8,.2,1)}
+.mb i:nth-child(1){top:15px}.mb i:nth-child(2){top:21px}
+.mb[aria-expanded=true] i:nth-child(1){top:18px;transform:rotate(45deg)}
+.mb[aria-expanded=true] i:nth-child(2){top:18px;transform:rotate(-45deg)}
+.mb:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+html.menu-open{overflow:hidden}
+#menu{position:fixed;inset:0;z-index:45;visibility:hidden;pointer-events:none;overflow:auto;opacity:0;transition:opacity .35s,visibility 0s .35s;
+  --ink:#f3f1ec;--bg:#0c0b0f;--muted:#9b9aa3;--line:rgba(255,255,255,.14);background:var(--bg);color:var(--ink)}
+#menu.open{visibility:visible;pointer-events:auto;opacity:1;transition:opacity .35s}
+[data-theme=dark] #menu{--ink:#111113;--bg:#f5f4f1;--muted:#6c6b71;--line:rgba(17,17,19,.12)}
+.mc{min-height:100%;max-width:720px;margin:0 auto;padding:108px 26px 30px;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.mlist{list-style:none}
+.mlist li{border-bottom:1px solid var(--line);opacity:0;transform:translateY(22px);transition:opacity .2s,transform .2s}
+.mlist li:last-child{border-bottom:0}
+#menu.open .mlist li{opacity:1;transform:none;transition:opacity .5s,transform .75s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i)*60ms + 200ms)}
+.mlist a{display:flex;align-items:center;gap:18px;padding:20px 4px;transition:padding .3s cubic-bezier(.2,.8,.2,1)}
+.mlist a:hover,.mlist a:focus-visible{padding-left:14px;outline:none}
+.mn{width:24px;font-size:.75rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.mt{flex:1;font-size:clamp(1.7rem,7.2vw,2.4rem);font-weight:600;letter-spacing:-.035em;line-height:1.15}
+.mt small{display:block;margin-top:5px;font-size:.84rem;font-weight:400;letter-spacing:0;color:var(--muted)}
+.mfoot{display:flex;flex-wrap:wrap;gap:10px;padding-top:22px;border-top:1px solid var(--line)}
+.mfoot a{padding:11px 20px;border-radius:999px;font-size:.88rem;font-weight:500;box-shadow:inset 0 0 0 1px var(--line)}
+html.menu-open .pill{--ink:#f3f1ec;--bg:#0c0b0f;--muted:#9b9aa3;--line:rgba(255,255,255,.16);background:linear-gradient(145deg,rgba(255,255,255,.14),rgba(255,255,255,.06));color:var(--ink)}
+html.menu-open .links .cta{color:#111113}
+html.menu-open[data-theme=dark] .pill{--ink:#111113;--bg:#f5f4f1;--muted:#6c6b71;--line:rgba(17,17,19,.12);background:linear-gradient(145deg,rgba(255,255,255,.92),rgba(255,255,255,.72));color:var(--ink)}
+html.menu-open[data-theme=dark] .links .cta{color:#fff}
+@media(max-width:760px){.links a:not(.cta){display:none}.mb{display:inline-block}}
+@media(max-width:380px){.links .cta{display:none}}
+@media(max-height:780px){.mc{padding-top:94px;gap:20px}.mlist a{padding:15px 4px}.mt{font-size:1.55rem}}
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+
+@media(max-width:860px){.get{grid-template-columns:1fr;gap:28px;padding:34px 24px}}
+@media(max-width:640px){
+  .hero{padding:118px 0 50px}
+  section{padding:60px 0}
+  .stats{grid-template-columns:repeat(2,1fr);row-gap:18px}
+  .stat:nth-child(2){border:0}
+  .list{padding:4px 20px;border-radius:26px}
+  .item{flex-direction:column;gap:10px}
+  .contact{padding:48px 22px;border-radius:28px}
+  .official a{flex-direction:column;align-items:flex-start;gap:2px}.official span{text-align:left}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+
+/* Dark theme */
+[data-theme=dark]{--bg:#0c0b0f;--ink:#f3f1ec;--muted:#9b9aa3;--line:rgba(255,255,255,.1);--accent:#a99dff;--ok:#3ccf8e;color-scheme:dark}
+[data-theme=dark] ::selection{background:var(--ink);color:var(--bg)}
+[data-theme=dark] .scene{background:radial-gradient(900px 500px at 50% -10%,#1d1c25,transparent 70%),radial-gradient(700px 500px at 100% 100%,#15141b,transparent 70%),var(--bg)}
+[data-theme=dark] .scene::after{background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px)}
+[data-theme=dark] .glass{background:linear-gradient(145deg,rgba(255,255,255,.11),rgba(255,255,255,.04) 50%,rgba(255,255,255,.08));box-shadow:0 0 0 1px rgba(255,255,255,.09),inset 0 1.5px 0 rgba(255,255,255,.3),inset 0 -1px 0 rgba(255,255,255,.04),0 2px 4px rgba(0,0,0,.3),0 24px 48px -20px rgba(0,0,0,.7)}
+[data-theme=dark] .glass::before{background:linear-gradient(135deg,rgba(255,255,255,.55) 0%,rgba(255,255,255,0) 30%,rgba(255,255,255,0) 70%,rgba(255,255,255,.35) 100%)}
+[data-theme=dark] .glass::after{background:radial-gradient(240px circle at var(--mx,25%) var(--my,0%),rgba(255,255,255,.14),transparent 65%),linear-gradient(112deg,rgba(255,255,255,.08),rgba(255,255,255,0) 30%)}
+[data-theme=dark] .links a:hover,[data-theme=dark] .tg:hover{background:rgba(255,255,255,.1)}
+[data-theme=dark] .links .cta{background:var(--ink);color:#111113}
+[data-theme=dark] .links .cta:hover{background:#fff;color:#111113}
+[data-theme=dark] .btn.dark{background:linear-gradient(180deg,#fff,#d8d6d0);color:#111113;box-shadow:inset 0 1px 0 #fff,0 14px 26px -10px rgba(0,0,0,.6)}
+[data-theme=dark] #sp{background:var(--ink)}
+[data-theme=dark] .bs span{background:linear-gradient(180deg,#f6f4ef 10%,#6c6b73);-webkit-background-clip:text;background-clip:text}
+[data-theme=dark] .bs em{background:var(--ink)}
+[data-theme=dark] .band.o .bs span{background:none;-webkit-text-stroke:1.5px var(--ink)}
+[data-theme=dark] .tg .sun{display:block}
+[data-theme=dark] .tg .moon{display:none}
+[data-theme=dark] h1 span{color:#6f6e78}
+[data-theme=dark] .phone{box-shadow:0 0 0 1px rgba(255,255,255,.12),inset 0 1px 0 rgba(255,255,255,.3),0 50px 80px -30px #000}
+.split{display:grid;grid-template-columns:1fr 340px;gap:48px;align-items:center;margin-top:36px}
+.split .list{margin-top:0}
+.split .phone{margin:0}
+@media(max-width:900px){.split{grid-template-columns:1fr}.split .phone{margin:10px auto 0}}
+.faq-more{margin-top:22px;color:var(--muted);font-size:.92rem}
+.faq-more a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.brand{white-space:nowrap}
+@media(max-width:640px){.brand i{display:none}.pill{padding-left:14px}}
+
+.float.glass{background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(255,255,255,.86))}
+[data-theme=dark] .float.glass{background:linear-gradient(145deg,rgba(32,31,40,.96),rgba(22,21,28,.92))}
+
+section,header{scroll-margin-top:0}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<i id="sp"></i>
+<div id="intro" aria-hidden="true"><div class="in"><img src="icon-192.png" alt="" width="92" height="92"><div class="nm"><i style="--k:0">O</i><i style="--k:1">m</i><i style="--k:2">n</i><i style="--k:3">i</i><i style="--k:4">V</i><i style="--k:5">i</i><i style="--k:6">e</i><i style="--k:7">w</i></div><div class="by">by SilencoreX</div></div><button type="button">Skip</button><i class="ln"></i></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="bend" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.009" numOctaves="2" seed="7" result="n"/><feGaussianBlur in="n" stdDeviation="2" result="b"/><feDisplacementMap in="SourceGraphic" in2="b" scale="38" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<div class="scene" aria-hidden="true"></div>
+
+<nav aria-label="Main">
+  <div class="pill glass">
+    <a href="#top" class="brand" aria-label="OmniView by SilencoreX, home"><img src="favicon.svg" alt="" width="26" height="26">OmniView <i>by SilencoreX</i></a>
+    <div class="links">
+      <a href="#features">Features</a><a href="#formats">File types</a><a href="#tools">Tools</a><a href="#faq">FAQ</a>
+      <button class="tg" type="button" aria-label="Switch theme"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <a href="#get" class="cta">Download</a><button class="mb" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+    </div>
+  </div>
+</nav>
+<div id="menu" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Site menu"><div class="mc"><ol class="mlist"><li style="--i:0"><a href="#features"><span class="mn">01</span><span class="mt">Features<small>Everything OmniView does</small></span></a></li><li style="--i:1"><a href="#formats"><span class="mn">02</span><span class="mt">File types<small>What it can open</small></span></a></li><li style="--i:2"><a href="#tools"><span class="mn">03</span><span class="mt">Tools<small>Side menu and pro tools</small></span></a></li><li style="--i:3"><a href="#get"><span class="mn">04</span><span class="mt">Download<small>Free APK for Android</small></span></a></li><li style="--i:4"><a href="#faq"><span class="mn">05</span><span class="mt">FAQ<small>Common questions</small></span></a></li></ol>
+  <div class="mfoot"><a href="https://silencorex.github.io/Portfolio/">SilencoreX</a><a href="https://wa.me/919082316590" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:arhaansvp00@gmail.com">Email</a><a href="https://instagram.com/sufiyan.xf" target="_blank" rel="noopener">Instagram</a></div></div></div>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="txt">
+      <div class="chip glass"><span class="dot"></span>Free · Android 5.0+ · No ads</div>
+      <p class="kicker"><b>File Manager by SilencoreX</b> · all-in-one file viewer</p>
+      <h1>OmniView. One app<span> for every file.</span></h1>
+      <p class="lead"><b>OmniView by SilencoreX</b> is a free all-in-one file viewer and dual-pane file manager for Android. Open PDFs, ZIPs, photos, code and media, edit images and HTML, and install XAPK bundles without a dozen separate apps.</p>
+      <div class="row">
+        <button type="button" class="btn dark" data-dl><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 21h14"/></svg> Download APK <small>Free</small></button>
+        <a href="#features" class="btn glass">See features <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+      <p class="note" id="dlnote" role="status" aria-live="polite"></p>
+      <div class="stats glass">
+        <div class="stat"><b>2</b><span>Panes</span></div>
+        <div class="stat"><b>5.0+</b><span>Android</span></div>
+        <div class="stat"><b>0</b><span>Ads</span></div>
+        <div class="stat"><b>Free</b><span>Forever</span></div>
+      </div>
+    </div>
+    <div class="hero-art show">
+      <div class="phone" role="img" aria-label="OmniView dual-pane file manager screen showing two folders side by side"><div class="scr" aria-hidden="true"><div class="sb"><span>9:41</span><i></i><span>●●●</span></div><div class="mh"><div class="hb"><i></i><i></i><i></i></div><div class="tt"><b>/storage/emulated/0</b><small>Folders: 24 &nbsp;Files: 118 &nbsp;Disk: 54.2G/118G</small></div><span class="ib"></span><span class="ib"></span></div><div class="panes"><div class="pane"><div class="ptab">Download</div><div class="fr"><span class="t"><svg viewBox="0 0 24 24" fill="#fff"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/></svg></span><div><b>OmniView</b><small>12 items · Dec 4</small></div></div><div class="fr"><span class="t"><svg viewBox="0 0 24 24" fill="#fff"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/></svg></span><div><b>apk</b><small>3 items · Dec 3</small></div></div><div class="fr sel"><span class="t l"><svg viewBox="0 0 24 24" fill="none" stroke="#111113" stroke-width="2" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg></span><div><b>Invoice_November_2026_final_signed.pdf</b><small>2.4 MB · Nov 30</small></div></div><div class="fr"><span class="t l"><svg viewBox="0 0 24 24" fill="none" stroke="#111113" stroke-width="2" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg></span><div><b>holiday-photos-2026-goa-trip.zip</b><small>148 MB · Nov 21</small></div></div><div class="fr"><span class="t l"><svg viewBox="0 0 24 24" fill="none" stroke="#111113" stroke-width="2" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg></span><div><b>notes.txt</b><small>1.2 KB · Nov 18</small></div></div></div><div class="pane"><div class="ptab">DCIM</div><div class="fr"><span class="t"><svg viewBox="0 0 24 24" fill="#fff"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/></svg></span><div><b>Camera</b><small>412 items · Today</small></div></div><div class="fr"><span class="t"><svg viewBox="0 0 24 24" fill="#fff"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/></svg></span><div><b>Screenshots</b><small>96 items · Today</small></div></div><div class="fr"><span class="t l"><svg viewBox="0 0 24 24" fill="none" stroke="#111113" stroke-width="2" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg></span><div><b>IMG_20261203_184512_HDR.jpg</b><small>3.8 MB · Dec 3</small></div></div><div class="fr"><span class="t l"><svg viewBox="0 0 24 24" fill="none" stroke="#111113" stroke-width="2" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg></span><div><b>VID_20261201_091133.mp4</b><small>212 MB · Dec 1</small></div></div><div class="fr"><span class="t l"><svg viewBox="0 0 24 24" fill="none" stroke="#111113" stroke-width="2" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg></span><div><b>scan_agreement_page_01.png</b><small>860 KB · Nov 29</small></div></div></div></div><div class="acts"><i class=""><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h10v10H9zM5 15V5h10"/></svg></i><i class="l"><svg viewBox="0 0 24 24" fill="none" stroke="#111113" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><i class="l"><svg viewBox="0 0 24 24" fill="none" stroke="#111113" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></i><i class="l"><svg viewBox="0 0 24 24" fill="none" stroke="#111113" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></i></div></div></div>
+      <div class="float glass f1"><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4M12 15v3"/></svg></span><span>Password ZIP<small>ZipCrypto + AES</small></span></div>
+      <div class="float glass f2"><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M15 9h.01"/></svg></span><span>Photo editor<small>Filters · crop · text</small></span></div>
+      <div class="float glass f3"><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span><span>XAPK installer<small>Pick what to install</small></span></div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<div class="band" aria-hidden="true"><div class="bt"><div class="bs"><span>Files</span><em></em><span>Archives</span><em></em><span>PDFs</span><em></em><span>Photos</span><em></em><span>Code</span><em></em></div><div class="bs"><span>Files</span><em></em><span>Archives</span><em></em><span>PDFs</span><em></em><span>Photos</span><em></em><span>Code</span><em></em></div></div></div>
+
+<section id="features">
+  <div class="wrap">
+    <div class="eyebrow rv">Features</div>
+    <h2 class="rv">An all-in-one file viewer and file manager.</h2>
+    <p class="sub rv">OmniView by SilencoreX replaces your file manager, PDF reader, ZIP tool, image editor and APK installer with one clean black and white app.</p>
+    <div class="do">
+<article class="glass rv" style="--d:0ms"><div class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h8v14H3zM13 5h8v14h-8z"/></svg></div><h3>Dual-pane file manager</h3><p>Two folders side by side, like a desktop file manager. Copy, move and compare between panes, with tabs, a path bar and full file names that wrap instead of being cut off.</p><div class="tg2"><span>Copy &amp; move</span><span>Tabs</span><span>Sort</span><span>Search</span></div></article>
+<article class="glass rv" style="--d:70ms"><div class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg></div><h3>Opens almost every file</h3><p>Images, PDF, HTML, SVG, text, code, Markdown, CSV, audio, video and fonts open inside OmniView. Anything else opens in a hex viewer, so you always see what is in the file.</p><div class="tg2"><span>PDF</span><span>Images</span><span>Code</span><span>Media</span><span>Fonts</span></div></article>
+<article class="glass rv" style="--d:140ms"><div class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4M12 15v3"/></svg></div><h3>ZIP, TAR and password ZIP</h3><p>Open archives like folders. View, extract and create encrypted ZIP files (ZipCrypto and AES), and keep a list of common passwords to try.</p><div class="tg2"><span>ZIP</span><span>TAR</span><span>AES</span><span>Password</span></div></article>
+<article class="glass rv" style="--d:0ms"><div class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M15 9h.01"/></svg></div><h3>Photo editor</h3><p>Adjust and filter, blur or pixelate, draw shapes, add text, crop with presets, flip, pick colours with an eyedropper and choose your export options.</p><div class="tg2"><span>Filters</span><span>Crop</span><span>Text</span><span>Export</span></div></article>
+<article class="glass rv" style="--d:70ms"><div class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7zM14 3v5h5M10 14h6M10 17h4"/></svg></div><h3>PDF viewer and markup</h3><p>Read PDFs smoothly, then annotate and save your changes without leaving the app.</p><div class="tg2"><span>View</span><span>Annotate</span><span>Save</span></div></article>
+<article class="glass rv" style="--d:140ms"><div class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div><h3>HTML live editor</h3><p>Write HTML with a live preview beside it. Tap an element on the page to edit it and the source updates too.</p><div class="tg2"><span>Code</span><span>Live preview</span><span>Visual edit</span></div></article>
+<article class="glass rv" style="--d:0ms"><div class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg></div><h3>XAPK, APKS and APKM installer</h3><p>Open split-APK bundles and choose what to install. Install with control over the details instead of a blind one-tap.</p><div class="tg2"><span>XAPK</span><span>APKS</span><span>APKM</span></div></article>
+<article class="glass rv" style="--d:70ms"><div class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg></div><h3>Recycle Bin</h3><p>Deleted files go to a bin first, so a wrong tap is not the end. Restore one file or empty everything when you are sure.</p><div class="tg2"><span>Restore</span><span>Empty bin</span></div></article>
+<article class="glass rv" style="--d:140ms"><div class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 7a4 4 0 0 0 5 5l-9 9-3-3 9-9a4 4 0 0 0-2-2zM5 5l3 3"/></svg></div><h3>Built-in pro tools</h3><p>Installed Apps with APK extract, Storage Analyzer, Text Editor, Colour Picker, Terminal and a Wi-Fi Remote Manager, all from one side menu.</p><div class="tg2"><span>Apps</span><span>Analyzer</span><span>Terminal</span><span>Remote</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="formats">
+  <div class="wrap">
+    <div class="eyebrow rv">File types</div>
+    <h2 class="rv">Open it. Whatever it is.</h2>
+    <p class="sub rv">OmniView opens most of the files on your phone inside the app. If it cannot draw a file, the hex viewer still shows you exactly what is inside.</p>
+    <div class="fmt rv"><span class="glass">PDF</span><span class="glass">PNG</span><span class="glass">JPG</span><span class="glass">WEBP</span><span class="glass">GIF</span><span class="glass">SVG</span><span class="glass">HTML</span><span class="glass">CSS</span><span class="glass">JS</span><span class="glass">JSON</span><span class="glass">XML</span><span class="glass">MD</span><span class="glass">TXT</span><span class="glass">CSV</span><span class="glass">ZIP</span><span class="glass">TAR</span><span class="glass">APK</span><span class="glass">XAPK</span><span class="glass">APKS</span><span class="glass">MP3</span><span class="glass">MP4</span><span class="glass">TTF</span><span class="glass">HEX</span></div>
+  </div>
+</section>
+
+<div class="band o" aria-hidden="true"><div class="bt"><div class="bs"><span>Clean</span><em></em><span>Fast</span><em></em><span>Modern</span><em></em><span>Premium</span><em></em></div><div class="bs"><span>Clean</span><em></em><span>Fast</span><em></em><span>Modern</span><em></em><span>Premium</span><em></em></div></div></div>
+
+<section id="tools">
+  <div class="wrap">
+    <div class="eyebrow rv">Tools</div>
+    <h2 class="rv">One side menu. Every tool.</h2>
+    <p class="sub rv">Swipe open the menu to see storage at a glance, jump to common folders and use the built-in tools.</p>
+    <div class="split">
+      <div class="list glass rv">
+<div class="item"><div><h3>Recycle Bin</h3><p>Restore deleted files or empty the bin.</p></div><span class="st glass">Built in</span></div>
+<div class="item"><div><h3>Installed Apps</h3><p>Search your apps, open them, extract the APK or a full .apks bundle, uninstall.</p></div><span class="st glass">Built in</span></div>
+<div class="item"><div><h3>Storage Analyzer</h3><p>See which folders and files use the most space, tap to jump there.</p></div><span class="st glass">Built in</span></div>
+<div class="item"><div><h3>Text Editor</h3><p>Create a text file in the current folder and edit it at once.</p></div><span class="st glass">Built in</span></div>
+<div class="item"><div><h3>Colour Picker</h3><p>Pick a colour and copy its hex code.</p></div><span class="st glass">Built in</span></div>
+<div class="item"><div><h3>Common Passwords</h3><p>Save passwords you often use and try them on locked ZIP files.</p></div><span class="st glass">Built in</span></div>
+<div class="item"><div><h3>Terminal</h3><p>Run shell commands inside the app’s own permissions.</p></div><span class="st glass">Built in</span></div>
+<div class="item"><div><h3>Remote Manager</h3><p>Manage phone files from a computer browser on the same Wi-Fi. PIN protected.</p></div><span class="st glass">Built in</span></div>
+      </div>
+      <div class="rv"><div class="phone" role="img" aria-label="OmniView side menu with storage and tools"><div class="scr" aria-hidden="true"><div class="sb"><span>9:41</span><i></i><span>●●●</span></div><div class="dr"><div class="pn"><div class="card"><b>Storage card</b><div class="bar"><i></i></div><small>54.20G used, 63.80G available</small></div><div class="h">Tools</div><div class="it"><i></i>Recycle Bin</div><div class="it"><i></i>Installed Apps</div><div class="it"><i></i>Storage Analyzer</div><div class="it"><i></i>Text Editor</div><div class="it"><i></i>Colour Picker</div><div class="it"><i></i>Common Passwords</div><div class="it"><i></i>Terminal</div><div class="h">Settings</div><div class="it"><i></i>Show hidden files</div><div class="it"><i></i>Delete to Recycle Bin</div></div><div class="sc"></div></div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="get">
+  <div class="wrap">
+    <div class="get glass rv">
+      <div>
+        <img class="ico" src="icon-192.png" alt="OmniView app icon" width="72" height="72">
+        <div class="eyebrow">Download</div>
+        <h2>Get OmniView for Android.</h2>
+        <p>Free APK from the official SilencoreX page. No account, no ads. Android 5.0 or newer.</p>
+        <button type="button" class="btn dark" data-dl><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 21h14"/></svg> Download APK <small>Free</small></button>
+        <p class="note" id="dlnote2" role="status" aria-live="polite"></p>
+      </div>
+      <dl class="spec">
+        <div><dt>App</dt><dd>OmniView by SilencoreX</dd></div>
+        <div><dt>Category</dt><dd>File manager &amp; viewer</dd></div>
+        <div><dt>Platform</dt><dd>Android 5.0+</dd></div>
+        <div><dt>Price</dt><dd>Free</dd></div>
+        <div><dt>Ads</dt><dd>None</dd></div>
+        <div><dt>Package</dt><dd>com.silencorex.omniview</dd></div>
+        <div><dt>Developer</dt><dd>SilencoreX</dd></div>
+      </dl>
+    </div>
+    <ol class="steps">
+      <li class="glass rv"><span class="sn">01</span><h3>Download the APK</h3><p>Tap Download APK above. Your browser saves the file.</p></li>
+      <li class="glass rv" style="--d:70ms"><span class="sn">02</span><h3>Allow the install</h3><p>If Android blocks it, open Settings, search “Install unknown apps” and allow your browser.</p></li>
+      <li class="glass rv" style="--d:140ms"><span class="sn">03</span><h3>Open OmniView</h3><p>Tap Install, open the app and allow file access so it can show your files.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="trust">
+  <div class="wrap">
+    <div class="eyebrow rv">Trust</div>
+    <h2 class="rv">Plain facts about OmniView.</h2>
+    <div class="tr-grid">
+      <div class="glass rv"><div class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></div><h3>Your files stay yours</h3><p>OmniView works on your phone. Nothing is uploaded. Remote Manager only runs when you start it, on your own Wi-Fi, with a PIN.</p></div>
+      <div class="glass rv" style="--d:70ms"><div class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></div><h3>Free, no ads</h3><p>No account, no ads and no paywall. Made by an independent developer.</p></div>
+      <div class="glass rv" style="--d:140ms"><div class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>Official links only</h3><p>OmniView is not on the Google Play Store yet. Download it only from this page. See the <a href="https://silencorex.github.io/Portfolio/">SilencoreX site</a>.</p></div>
+    </div>
+    <div class="eyebrow rv" style="margin-top:56px">More from SilencoreX</div>
+    <div class="official glass rv">
+      <a href="https://silencorex.github.io/Premium-By-SilencoreX/" target="_blank" rel="noopener"><b>Premium by SilencoreX</b><span>All-in-one chat, AI images and code tools</span></a>
+      <a href="https://silencorex.github.io/Code-Checker-by-SilencoreX/" target="_blank" rel="noopener"><b>CodeChecker</b><span>Find the exact line of a code error</span></a>
+      <a href="https://silencorex.github.io/Apkbuilder-by-silencorex-/" target="_blank" rel="noopener"><b>APK Builder</b><span>Turn any website into an Android app</span></a>
+      <a href="https://silencorex.github.io/Portfolio/" target="_blank" rel="noopener"><b>SilencoreX</b><span>silencorex.github.io/Portfolio</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="eyebrow rv">FAQ</div>
+    <h2 class="rv">Questions, answered.</h2>
+    <div class="faq rv">
+<details class="glass"><summary>What is OmniView by SilencoreX?</summary><p>OmniView is a free Android app by SilencoreX that combines an all-in-one file viewer with a dual-pane file manager. You can browse files, open PDFs, images, code, archives and media, edit photos and HTML, and install XAPK or APKS bundles from one app. It is also written “Omni View”.</p></details>
+<details class="glass"><summary>Is OmniView free? Are there ads?</summary><p>Yes, OmniView is free. It has no ads and no sign-up or account.</p></details>
+<details class="glass"><summary>Is this the File Manager by SilencoreX?</summary><p>Yes. OmniView is the file manager and file viewer made by SilencoreX (Sufiyan, Mumbai). It sits alongside Premium, CodeChecker and APK Builder, which are other free apps by SilencoreX.</p></details>
+<details class="glass"><summary>Which Android versions does OmniView support?</summary><p>Android 5.0 (API 21) and newer.</p></details>
+<details class="glass"><summary>What file types can OmniView open?</summary><p>Images, PDF, HTML, SVG, text, code, Markdown, CSV, audio, video, fonts, ZIP and TAR archives, and APK, XAPK, APKS and APKM packages. Files it cannot render open in a hex viewer.</p></details>
+<details class="glass"><summary>Can OmniView open password-protected ZIP files?</summary><p>Yes. It can view and extract encrypted ZIP files (ZipCrypto and AES) and create new ones with a password. It can also try a list of passwords you saved.</p></details>
+<details class="glass"><summary>What is a dual-pane file manager?</summary><p>It shows two folders at the same time, side by side. You can copy or move files from one pane to the other without switching screens.</p></details>
+<details class="glass"><summary>Where do I download OmniView?</summary><p>Only from the official OmniView page by SilencoreX on this website. OmniView is not on the Google Play Store yet, so Android may ask you to allow installs from your browser or file manager. This is normal for direct APK downloads.</p></details>
+<details class="glass"><summary>The install is blocked. What should I do?</summary><p>Open Settings, search for “Install unknown apps”, allow it for your browser or file manager, then open the APK again.</p></details>
+<details class="glass"><summary>Does OmniView send my files anywhere?</summary><p>No. Files stay on your phone. The Remote Manager only runs when you start it, works on your local Wi-Fi and asks for a PIN.</p></details>
+<details class="glass"><summary>Can I delete files by mistake?</summary><p>Deleted files go to the Recycle Bin by default, where you can restore them. You can turn this off in the side menu settings.</p></details>
+<details class="glass"><summary>How do I get help or report a problem?</summary><p>Message SilencoreX on WhatsApp or email arhaansvp00@gmail.com. You can also reach Sufiyan on Instagram at @sufiyan.xf.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact glass rv">
+      <div class="eyebrow">Contact</div>
+      <h2>Found a bug? Want a feature?</h2>
+      <p>OmniView is built by one developer. Tell me what to fix or add next.</p>
+      <div class="row">
+        <a href="https://wa.me/919082316590" target="_blank" rel="noopener" class="btn dark">WhatsApp <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a href="mailto:arhaansvp00@gmail.com" class="btn glass">Email</a>
+        <a href="https://instagram.com/sufiyan.xf" target="_blank" rel="noopener" class="btn glass">Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fm"><svg viewBox="147.3 203.2 165.4 205.2" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M 191.371094 244.003906 L 147.320312 279.394531 L 147.320312 330.871094 L 204.980469 366.503906 L 204.980469 388.285156 L 227.5 408.082031 L 227.5 343.246094 L 165.382812 297.460938 L 191.371094 275.1875 Z M 191.371094 244.003906 M 232.207031 203.167969 L 204.980469 230.640625 L 204.980469 291.523438 L 241.609375 317.753906 L 241.609375 408.332031 L 264.875 385.070312 L 264.875 334.332031 L 277.988281 343.742188 L 277.988281 368.484375 L 312.636719 338.789062 L 312.636719 331.859375 L 232.207031 271.226562 Z M 232.207031 203.167969 M 245.8125 229.898438 L 245.8125 260.339844 L 312.386719 309.339844 L 312.386719 271.96875 Z M 245.8125 229.898438"/></svg></div>
+    © <span id="yr">2026</span> OmniView by SilencoreX · Built with care in Mumbai · <a href="privacy.html">Privacy</a> · <a href="https://silencorex.github.io/Portfolio/">SilencoreX</a>
+    <span class="upd">Last updated: December 2026</span>
+  </div>
+</footer>
+<script>
+/* ====================================================================
+   EDIT HERE: paste the direct APK link in url, e.g.
+   url: "https://github.com/SilencoreX/OmniView-by-SilencoreX/releases/download/v1.0/OmniView.apk"
+   ==================================================================== */
+var OMNI = {
+  url: "",
+  fileName: "OmniView.apk",
+  whatsapp: "https://wa.me/919082316590?text=" + encodeURIComponent("Hi, I want the OmniView APK")
+};
+
+(function () {
+  var root = document.documentElement;
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion:reduce)").matches;
+  var $ = function (q) { return document.querySelector(q); };
+  var $$ = function (q) { return [].slice.call(document.querySelectorAll(q)); };
+  $("#yr").textContent = new Date().getFullYear();
+
+  /* ---- intro ---- */
+  var intro = $("#intro");
+  function endIntro() {
+    if (!root.classList.contains("building")) return;
+    intro.classList.add("out");
+    setTimeout(function () { root.classList.remove("building"); intro.style.display = "none"; }, 600);
+    try { sessionStorage.setItem("omni-intro", "1"); } catch (e) {}
+  }
+  if (root.classList.contains("building")) {
+    setTimeout(endIntro, 2300);
+    intro.querySelector("button").addEventListener("click", endIntro);
+  }
+
+  /* ---- glass spotlight ---- */
+  if (/Chrome\//.test(navigator.userAgent) && matchMedia("(hover:hover) and (min-width:900px)").matches) root.classList.add("refract");
+  document.addEventListener("pointermove", function (e) {
+    if (e.pointerType !== "mouse") return;
+    var g = e.target.closest && e.target.closest(".glass");
+    if (!g) return;
+    var r = g.getBoundingClientRect();
+    g.style.setProperty("--mx", (e.clientX - r.left) + "px");
+    g.style.setProperty("--my", (e.clientY - r.top) + "px");
+  });
+
+  /* ---- reveal on scroll ---- */
+  var rv = $$(".rv");
+  if ("IntersectionObserver" in window && !reduce) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("v"); io.unobserve(en.target); } });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: .08 });
+    rv.forEach(function (n) { io.observe(n); });
+    setTimeout(function () { rv.forEach(function (n) { n.classList.add("v"); }); }, 6000);
+  } else { rv.forEach(function (n) { n.classList.add("v"); }); }
+
+  /* ---- progress bar + nav hide ---- */
+  var sp = $("#sp"), pill = $(".pill"), lastY = 0, tick = false;
+  function onScroll() {
+    var y = window.scrollY || 0, h = document.documentElement.scrollHeight - innerHeight;
+    sp.style.transform = "scaleX(" + (h > 0 ? Math.min(1, y / h) : 0) + ")";
+    if (!root.classList.contains("menu-open")) {
+      if (y > lastY + 6 && y > 220) pill.classList.add("hide");
+      else if (y < lastY - 6 || y < 120) pill.classList.remove("hide");
+    }
+    lastY = y; tick = false;
+  }
+  addEventListener("scroll", function () { if (!tick) { tick = true; requestAnimationFrame(onScroll); } }, { passive: true });
+
+  /* ---- theme (ink sweep, same as the SilencoreX site) ---- */
+  var tg = $(".tg"), meta = $("meta[name=theme-color]");
+  function apply(next) {
+    if (next === "dark") root.setAttribute("data-theme", "dark"); else root.removeAttribute("data-theme");
+    if (meta) meta.content = next === "dark" ? "#0c0b0f" : "#f5f4f1";
+    try { localStorage.setItem("omni-theme", next); } catch (e) {}
+  }
+  if (root.getAttribute("data-theme") === "dark" && meta) meta.content = "#0c0b0f";
+  function poly(t, W, H, ox, oy) {
+    var tx = ox < W / 2 ? W : 0, ty = oy < H / 2 ? H : 0, dx = tx - ox, dy = ty - oy, dl = Math.hypot(dx, dy) || 1; dx /= dl; dy /= dl;
+    var px = -dy, py = dx, Ld = Math.hypot(W, H), mx = 0;
+    [[0, 0], [W, 0], [0, H], [W, H]].forEach(function (c) { mx = Math.max(mx, (c[0] - ox) * dx + (c[1] - oy) * dy); });
+    var f = -80 + t * (mx + 330), amp = (35 + 125 * Math.sin(Math.PI * t)) * (W < 600 ? .75 : 1), pts = [], N = 120, i, u, n, d;
+    for (i = 0; i <= N; i++) {
+      u = -Ld + 2 * Ld * i / N;
+      n = amp * (.55 * Math.sin(u * .017 + 1.3 + t * 5) + .3 * Math.sin(u * .045 - t * 7 + .7) + .15 * Math.sin(u * .075 + t * 11)) + Math.pow(Math.max(0, Math.sin(u * .028 + 2.1 + t * 3)), 6) * amp * 1.5;
+      d = f + n; pts.push((ox + px * u + dx * d).toFixed(1) + "px " + (oy + py * u + dy * d).toFixed(1) + "px");
+    }
+    var b = -2 * Ld;
+    pts.push((ox + px * Ld + dx * b).toFixed(1) + "px " + (oy + py * Ld + dy * b).toFixed(1) + "px");
+    pts.push((ox - px * Ld + dx * b).toFixed(1) + "px " + (oy - py * Ld + dy * b).toFixed(1) + "px");
+    return "polygon(" + pts.join(",") + ")";
+  }
+  tg.addEventListener("click", function () {
+    var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    if (!document.startViewTransition || reduce) { apply(next); return; }
+    var r = tg.getBoundingClientRect(), ox = r.left + r.width / 2, oy = r.top + r.height / 2, W = innerWidth, H = innerHeight;
+    var vt = document.startViewTransition(function () { apply(next); });
+    vt.ready.then(function () {
+      var kf = [], i; for (i = 0; i <= 40; i++) kf.push({ clipPath: poly(i / 40, W, H, ox, oy) });
+      root.animate(kf, { duration: 1050, easing: "cubic-bezier(.6,0,.3,1)", fill: "forwards", pseudoElement: "::view-transition-new(root)" });
+    }).catch(function () {});
+  });
+
+  /* ---- mobile menu ---- */
+  var mb = $(".mb"), menu = $("#menu");
+  function setMenu(open) {
+    mb.setAttribute("aria-expanded", open ? "true" : "false");
+    menu.classList.toggle("open", open);
+    menu.setAttribute("aria-hidden", open ? "false" : "true");
+    root.classList.toggle("menu-open", open);
+    if (open) pill.classList.remove("hide");
+  }
+  mb.addEventListener("click", function () { setMenu(!menu.classList.contains("open")); });
+  addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
+
+  /* ---- in-page links: scroll with JS so they also work when the file is opened from a file manager (content://) ---- */
+  $$('a[href^="#"]').forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      var id = a.getAttribute("href").slice(1), t = id ? document.getElementById(id) : document.body;
+      if (!t) return;
+      e.preventDefault();
+      var inMenu = menu.classList.contains("open");
+      if (inMenu) setMenu(false);
+      setTimeout(function () {
+        if (id === "top") window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+        else t.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+      }, inMenu ? 80 : 0);
+    });
+  });
+
+  /* ---- download ---- */
+  function note(html) { ["dlnote", "dlnote2"].forEach(function (id) { var n = document.getElementById(id); if (n) n.innerHTML = html; }); }
+  $$("[data-dl]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      if (OMNI.url) {
+        var a = document.createElement("a");
+        a.href = OMNI.url; a.download = OMNI.fileName; a.rel = "noopener"; a.target = "_blank";
+        document.body.appendChild(a); a.click(); a.remove();
+        note("Download started. If Android blocks the install, allow “Install unknown apps” for your browser.");
+      } else {
+        note("The download link goes live here very soon. Want it now? <a href=\"" + OMNI.whatsapp + "\" target=\"_blank\" rel=\"noopener\">Message on WhatsApp</a>.");
+      }
+    });
+  });
+})();
+
+</script>
+</body>
+</html>
